@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>云烟录 — 隐私政策</title>
+  <meta name="description" content="云烟录的隐私政策：数据只存本机、不收集、不上传。">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <main class="wrap">
+    <a class="brand" href="../">云烟录</a>
+    
+
+    <p class="eyebrow">隐私</p>
+    <h1>隐私政策</h1>
+    <p class="meta">最后更新：2026 年 11 月</p>
+
+    <p>云烟录（英文名 QuantitySmoke，以下简称「本应用」）是一本只在本机运行的吸烟记录账本。本政策说明本应用如何处理你的信息。</p>
+
+    <h2>一、我们不向服务器收集数据</h2>
+    <p>本应用没有账号体系，不连接服务器，不集成第三方统计、广告或社交 SDK，也不会把任何信息传出你的设备。App Store 隐私标签为「不收集数据」。</p>
+    <p>我们不收集：姓名、电子邮箱、电话号码、通讯录、位置、照片、设备标识（如 IDFA / IDFV）。应用只在本机保留少量运行诊断（如启动耗时、写失败计数、系统终止原因），用于定位自身问题，不会上传或与第三方共享。</p>
+
+    <h2>二、只保存在本机的信息</h2>
+    <ul>
+      <li><strong>吸烟记录</strong>：每一条记录的绝对时间，以及记录时的单价快照。</li>
+      <li><strong>应用设置</strong>：换日点、参考值、每包价格与支数、外观。</li>
+      <li><strong>本机诊断</strong>：启动耗时、写失败计数与系统终止原因，只保存在本机，不上传。</li>
+      <li><strong>本机状态</strong>：是否完成首次使用引导、上次导出时间。</li>
+    </ul>
+    <p>记录与设置保存在本机数据库与系统偏好中，不上传，也不写入 iCloud 或 iTunes 备份（避免数据库与 WAL 文件错配）；诊断日志只写在本机日志目录，不会上传。因此卸载应用、抹除设备或换机都会丢失数据，请按需手动导出备份。</p>
+
+    <h2>三、你的控制权</h2>
+    <ul>
+      <li><strong>导出</strong>：在「设置 → 数据与隐私 → 备份与导出」可导出 JSON 全量备份或 CSV 明细。导出文件为明文，请自行妥善保管。</li>
+      <li><strong>删除</strong>：同一入口可清空全部记录与设置；卸载应用会删除本机全部数据（含「上次导出时间」）。</li>
+    </ul>
+
+    <h2>四、数据安全</h2>
+    <p>数据位于应用沙盒内，受 iOS 文件数据保护约束。由于数据不离开设备，安全边界主要取决于设备本身：建议开启设备密码与生物识别，并定期导出备份。</p>
+
+    <h2>五、第三方</h2>
+    <p>本应用不集成第三方 SDK。你通过 App Store 下载、更新本应用，或在 TestFlight 中测试时，Apple 会按其隐私政策处理相关数据，这部分不由本应用控制。若你从本应用打开支持页或隐私政策网页，网页托管服务商可能记录常规访问日志（如 IP、访问时间、User-Agent），这是静态网页托管的标准行为，不由本应用控制。</p>
+
+    <h2>六、未成年人</h2>
+    <p>本应用涉及烟草使用记录，不面向 18 岁以下人群；App Store 年龄分级以实际问卷结果为准（预期 18+）。</p>
+
+    <h2>七、健康声明</h2>
+    <p>本应用是个人记录工具，不提供医疗建议、不鼓励吸烟，也不提供任何健康收益估算。吸烟有害健康；如有健康需求，请咨询专业医疗人员。</p>
+
+    <h2>八、政策更新</h2>
+    <p>政策更新时我们会修改本页的更新时间，并在应用内「关于 → 隐私政策」同步。重大变更会在应用内说明。</p>
+
+    <h2>九、联系我们</h2>
+    <div class="contact">
+      <p>支持邮箱：<a href="mailto:1185934747@qq.com">1185934747@qq.com</a></p>
+      <p>支持页：<a href="https://hosheali.github.io/quantitysmoke-site/support/">https://hosheali.github.io/quantitysmoke-site/support/</a></p>
+    </div>
+
+    <footer>
+      <p><a href="../support/">支持与反馈</a> · <a href="../">返回首页</a></p>
+      <p>Copyright © 2026 云烟录</p>
+    </footer>
+  </main>
+</body>
+</html>
